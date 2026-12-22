@@ -1,0 +1,14 @@
+﻿:root{--md-primary-fg-color:#fff;--md-primary-bg-color:#203039;--md-accent-fg-color:#176b73;--md-typeset-a-color:#176b73}
+.md-header{border-bottom:1px solid #e4eaec;box-shadow:none}
+.md-header__title{font-weight:650;letter-spacing:-.02em}
+.md-search__form{background:#f3f6f6;border:1px solid #e4eaec;border-radius:7px}
+.md-sidebar__scrollwrap{scrollbar-width:thin}
+.md-nav__title{color:#60717a;font-weight:650}
+.md-nav__link--active,.md-nav__link:hover{color:#176b73}
+.md-content__inner{max-width:850px}
+.md-typeset{color:#203039;font-size:.78rem;line-height:1.75}
+.md-typeset h1,.md-typeset h2,.md-typeset h3{color:#203039;font-weight:650;letter-spacing:-.025em}
+.md-typeset h1{margin-bottom:1.1em}
+.md-typeset h2{border-bottom:1px solid #e4eaec;padding-bottom:.4em}
+.md-typeset table:not([class]) th{background:#f4f7f7}
+.md-typeset code,.md-typeset pre{border-radius:5px}

@@ -1,0 +1,8 @@
+.venv
+.uv-cache
+.git
+__pycache__
+*.ipynb
+artifacts
+frontend/node_modules
+frontend/dist
